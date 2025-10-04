@@ -1,0 +1,319 @@
+{
+  "volunteer_opportunities": [
+    {
+      "id": "vo_001",
+      "title": "City Harvest - Food Rescue & Distribution",
+      "organization": "City Harvest",
+      "category": "Community & Social Services",
+      "location": {
+        "borough": "Multiple locations",
+        "address": "Various warehouses across NYC",
+        "zip_code": "10001"
+      },
+      "description": "Help rescue excess food from restaurants, grocers, and farms to deliver to New York's food pantries and soup kitchens. Volunteers sort donated food, pack boxes for distribution, and assist with mobile markets serving underserved neighborhoods.",
+      "time_commitment": "3-4 hours per shift",
+      "schedule": ["Weekdays", "Weekends"],
+      "skills_needed": ["Physical fitness", "Team work"],
+      "age_requirement": "16+",
+      "contact": {
+        "email": "volunteer@cityharvest.org",
+        "phone": "(212) 894-8000",
+        "website": "https://www.cityharvest.org/volunteer"
+      }
+    },
+    {
+      "id": "vo_002",
+      "title": "Coalition for the Homeless - Meal Service",
+      "organization": "Coalition for the Homeless",
+      "category": "Community & Social Services",
+      "location": {
+        "borough": "Manhattan, Brooklyn, Bronx",
+        "address": "Multiple shelter locations",
+        "zip_code": "10013"
+      },
+      "description": "Serve hot meals at homeless shelters across NYC. Volunteers help prepare food, serve dinner to shelter residents, and clean up afterward. Evening shifts available throughout Manhattan, Brooklyn, and the Bronx.",
+      "time_commitment": "2-3 hours per shift",
+      "schedule": ["Evenings", "Weekends"],
+      "skills_needed": ["Food handling", "Compassion", "Customer service"],
+      "age_requirement": "18+",
+      "contact": {
+        "email": "volunteer@cfthomeless.org",
+        "phone": "(212) 776-2000",
+        "website": "https://www.coalitionforthehomeless.org/volunteer"
+      }
+    },
+    {
+      "id": "vo_003",
+      "title": "New York Cares - Winter Wishes Drive",
+      "organization": "New York Cares",
+      "category": "Community & Social Services",
+      "location": {
+        "borough": "All boroughs",
+        "address": "Various community centers",
+        "zip_code": "10018"
+      },
+      "description": "Collect and distribute winter clothing, coats, and essential items to New Yorkers in need. Volunteers organize donation drives, sort items at warehouses, and help with distribution events at shelters and community centers.",
+      "time_commitment": "Flexible, 2-6 hours",
+      "schedule": ["Weekdays", "Weekends", "Seasonal (Winter)"],
+      "skills_needed": ["Organization", "Logistics"],
+      "age_requirement": "16+",
+      "contact": {
+        "email": "info@newyorkcares.org",
+        "phone": "(212) 228-5000",
+        "website": "https://www.newyorkcares.org"
+      }
+    },
+    {
+      "id": "vo_004",
+      "title": "826 NYC - Writing & Tutoring",
+      "organization": "826 NYC",
+      "category": "Education & Youth",
+      "location": {
+        "borough": "Brooklyn, Manhattan",
+        "address": "372 5th Avenue, Brooklyn",
+        "zip_code": "11215"
+      },
+      "description": "Tutor students in creative and expository writing at after-school programs in Brooklyn and Manhattan. Help elementary through high school students develop writing skills, work on homework, and build confidence through one-on-one mentorship.",
+      "time_commitment": "2 hours per week, ongoing",
+      "schedule": ["Weekday afternoons"],
+      "skills_needed": ["Writing", "Teaching", "Patience"],
+      "age_requirement": "18+",
+      "contact": {
+        "email": "volunteer@826nyc.org",
+        "phone": "(718) 499-9884",
+        "website": "https://www.826nyc.org/volunteer"
+      }
+    },
+    {
+      "id": "vo_005",
+      "title": "New York Public Library - Homework Help",
+      "organization": "New York Public Library",
+      "category": "Education & Youth",
+      "location": {
+        "borough": "All boroughs",
+        "address": "Multiple branch libraries",
+        "zip_code": "10018"
+      },
+      "description": "Assist students with homework and reading at branch libraries throughout the five boroughs. Volunteers help with math, reading comprehension, and provide encouragement to students from underserved communities.",
+      "time_commitment": "2-3 hours per week",
+      "schedule": ["Weekday afternoons", "Saturdays"],
+      "skills_needed": ["Tutoring", "Math", "Reading", "Patience"],
+      "age_requirement": "16+",
+      "contact": {
+        "email": "volunteer@nypl.org",
+        "phone": "(917) 275-6975",
+        "website": "https://www.nypl.org/volunteer"
+      }
+    },
+    {
+      "id": "vo_006",
+      "title": "Girls Who Code - Tech Mentorship",
+      "organization": "Girls Who Code",
+      "category": "Education & Youth",
+      "location": {
+        "borough": "Manhattan, Brooklyn",
+        "address": "Various schools and community centers",
+        "zip_code": "10014"
+      },
+      "description": "Mentor middle and high school girls learning computer programming. Help facilitate coding clubs, provide guidance on projects, and share experiences working in technology fields. No coding experience required for some roles.",
+      "time_commitment": "1-2 hours per week, 10-week commitment",
+      "schedule": ["Weekday afternoons"],
+      "skills_needed": ["Technology interest", "Mentorship", "Optional: Coding"],
+      "age_requirement": "18+",
+      "contact": {
+        "email": "clubs@girlswhocode.com",
+        "phone": "(212) 999-5880",
+        "website": "https://www.girlswhocode.com/get-involved"
+      }
+    },
+    {
+      "id": "vo_007",
+      "title": "Central Park Conservancy - Park Restoration",
+      "organization": "Central Park Conservancy",
+      "category": "Environment & Parks",
+      "location": {
+        "borough": "Manhattan",
+        "address": "Central Park, various locations",
+        "zip_code": "10022"
+      },
+      "description": "Join weekend volunteer days to maintain and beautify Central Park. Activities include mulching, weeding, planting seasonal flowers, and clearing trails. All tools and training provided.",
+      "time_commitment": "3 hours per session",
+      "schedule": ["Weekend mornings"],
+      "skills_needed": ["Outdoor work", "Physical fitness"],
+      "age_requirement": "13+ (minors with adult)",
+      "contact": {
+        "email": "volunteer@centralparknyc.org",
+        "phone": "(212) 310-6600",
+        "website": "https://www.centralparknyc.org/volunteer"
+      }
+    },
+    {
+      "id": "vo_008",
+      "title": "GrowNYC - Community Garden Support",
+      "organization": "GrowNYC",
+      "category": "Environment & Parks",
+      "location": {
+        "borough": "All boroughs",
+        "address": "Various community gardens",
+        "zip_code": "10013"
+      },
+      "description": "Help maintain community gardens across NYC's neighborhoods. Volunteers assist with composting, garden bed preparation, planting, and hosting educational workshops about urban agriculture and sustainability.",
+      "time_commitment": "2-4 hours, flexible",
+      "schedule": ["Weekends", "Weekday mornings"],
+      "skills_needed": ["Gardening interest", "Physical work"],
+      "age_requirement": "All ages welcome",
+      "contact": {
+        "email": "volunteer@grownyc.org",
+        "phone": "(212) 788-7900",
+        "website": "https://www.grownyc.org/volunteer"
+      }
+    },
+    {
+      "id": "vo_009",
+      "title": "Hudson River Park Trust - Waterfront Cleanup",
+      "organization": "Hudson River Park Trust",
+      "category": "Environment & Parks",
+      "location": {
+        "borough": "Manhattan",
+        "address": "Hudson River Park, various piers",
+        "zip_code": "10014"
+      },
+      "description": "Participate in monthly cleanups along the Hudson River waterfront. Remove litter, debris, and invasive species while learning about river ecology and conservation efforts.",
+      "time_commitment": "2-3 hours per cleanup",
+      "schedule": ["Monthly Saturday mornings"],
+      "skills_needed": ["Environmental interest", "Physical work"],
+      "age_requirement": "12+ (minors with adult)",
+      "contact": {
+        "email": "volunteer@hrpt.ny.gov",
+        "phone": "(212) 627-2020",
+        "website": "https://www.hudsonriverpark.org/volunteer"
+      }
+    },
+    {
+      "id": "vo_010",
+      "title": "ASPCA - Animal Care Assistance",
+      "organization": "ASPCA",
+      "category": "Animals & Wildlife",
+      "location": {
+        "borough": "Manhattan",
+        "address": "424 E 92nd St, New York",
+        "zip_code": "10128"
+      },
+      "description": "Socialize animals, assist with feeding and cleaning, help with adoption events, and provide administrative support at the ASPCA adoption center. Help cats and dogs find their forever homes.",
+      "time_commitment": "4 hours per week, 6-month commitment",
+      "schedule": ["Flexible shifts available"],
+      "skills_needed": ["Animal care", "Reliability", "Compassion"],
+      "age_requirement": "18+",
+      "contact": {
+        "email": "volunteer@aspca.org",
+        "phone": "(212) 876-7700",
+        "website": "https://www.aspca.org/volunteer"
+      }
+    },
+    {
+      "id": "vo_011",
+      "title": "Animal Haven - Dog Walking & Cat Socialization",
+      "organization": "Animal Haven",
+      "category": "Animals & Wildlife",
+      "location": {
+        "borough": "Manhattan",
+        "address": "251 Centre St, New York",
+        "zip_code": "10013"
+      },
+      "description": "Walk shelter dogs through the streets of NYC, help socialize cats in the cat lounge, and assist with weekend adoption events. Provide love and care to animals awaiting their forever homes.",
+      "time_commitment": "2-3 hours per week",
+      "schedule": ["Flexible, 7 days a week"],
+      "skills_needed": ["Animal handling", "Dog walking experience helpful"],
+      "age_requirement": "16+ (18+ for dog walking)",
+      "contact": {
+        "email": "volunteer@animalhavenshelter.org",
+        "phone": "(212) 274-8511",
+        "website": "https://www.animalhavenshelter.org/volunteer"
+      }
+    },
+    {
+      "id": "vo_012",
+      "title": "Food Bank For New York City - Pantry Support",
+      "organization": "Food Bank For New York City",
+      "category": "Community & Social Services",
+      "location": {
+        "borough": "All boroughs",
+        "address": "Multiple food pantry locations",
+        "zip_code": "10004"
+      },
+      "description": "Support community food pantries by helping stock shelves, pack food bags for distribution, greet clients, and assist with administrative tasks. Help feed New Yorkers facing food insecurity.",
+      "time_commitment": "3-4 hours per shift",
+      "schedule": ["Weekdays", "Weekends"],
+      "skills_needed": ["Customer service", "Physical work", "Bilingual helpful"],
+      "age_requirement": "14+",
+      "contact": {
+        "email": "volunteer@foodbanknyc.org",
+        "phone": "(212) 566-7855",
+        "website": "https://www.foodbanknyc.org/volunteer"
+      }
+    },
+    {
+      "id": "vo_013",
+      "title": "Big Brothers Big Sisters NYC - Youth Mentoring",
+      "organization": "Big Brothers Big Sisters of NYC",
+      "category": "Education & Youth",
+      "location": {
+        "borough": "All boroughs",
+        "address": "Community-based mentoring",
+        "zip_code": "10038"
+      },
+      "description": "Become a mentor to a young person in NYC. Spend time together doing activities, providing guidance, and building a positive relationship. Help youth reach their potential through one-on-one mentorship.",
+      "time_commitment": "4-8 hours per month, 1-year commitment",
+      "schedule": ["Flexible, based on match"],
+      "skills_needed": ["Mentorship", "Reliability", "Positive role model"],
+      "age_requirement": "18+",
+      "contact": {
+        "email": "info@bigsnyc.org",
+        "phone": "(212) 686-2042",
+        "website": "https://www.bigsnyc.org/volunteer"
+      }
+    },
+    {
+      "id": "vo_014",
+      "title": "Robin Hood Foundation - Tax Preparation Assistance",
+      "organization": "Robin Hood Foundation",
+      "category": "Community & Social Services",
+      "location": {
+        "borough": "Multiple locations",
+        "address": "Various community centers",
+        "zip_code": "10271"
+      },
+      "description": "Help low-income New Yorkers file their tax returns for free during tax season. Receive IRS training and certification to prepare taxes. Help families claim important credits and refunds.",
+      "time_commitment": "4-8 hours per week during tax season",
+      "schedule": ["January - April, flexible shifts"],
+      "skills_needed": ["Detail-oriented", "Math skills", "Training provided"],
+      "age_requirement": "18+",
+      "contact": {
+        "email": "volunteer@robinhood.org",
+        "phone": "(212) 455-6000",
+        "website": "https://www.robinhood.org/get-involved"
+      }
+    },
+    {
+      "id": "vo_015",
+      "title": "God's Love We Deliver - Meal Preparation",
+      "organization": "God's Love We Deliver",
+      "category": "Health & Medical",
+      "location": {
+        "borough": "Manhattan",
+        "address": "166 Avenue of the Americas, New York",
+        "zip_code": "10013"
+      },
+      "description": "Prepare and package nutritious meals for people living with serious illnesses across NYC. Work in the kitchen chopping vegetables, assembling meals, and packaging food for delivery to homebound clients.",
+      "time_commitment": "2.5 hours per shift",
+      "schedule": ["Morning and afternoon shifts, 7 days a week"],
+      "skills_needed": ["Food preparation", "Teamwork", "Standing for duration"],
+      "age_requirement": "12+ (minors with adult)",
+      "contact": {
+        "email": "volunteer@glwd.org",
+        "phone": "(212) 294-8102",
+        "website": "https://www.godslovewedeliver.org/volunteer"
+      }
+    }]
+  
+}

@@ -1,0 +1,185 @@
+{
+  "mock_posts": [
+    {
+      "id": "post_001",
+      "author": "did:plc:test001",
+      "text": "I'd love to volunteer at an animal shelter this weekend. Anyone know good places in Manhattan?",
+      "expected": "should_match",
+      "category": "Animals & Wildlife"
+    },
+    {
+      "id": "post_002",
+      "author": "did:plc:test002",
+      "text": "Looking to give back to my community. Interested in helping with food distribution in Brooklyn.",
+      "expected": "should_match",
+      "category": "Community & Social Services"
+    },
+    {
+      "id": "post_003",
+      "author": "did:plc:test003",
+      "text": "Anyone else love volunteering? I tutor kids every Saturday and it's so rewarding!",
+      "expected": "should_match",
+      "category": "Education & Youth"
+    },
+    {
+      "id": "post_004",
+      "author": "did:plc:test004",
+      "text": "Just had the best pizza in NYC! Highly recommend Joe's in Manhattan 🍕",
+      "expected": "should_not_match",
+      "category": "N/A"
+    },
+    {
+      "id": "post_005",
+      "author": "did:plc:test005",
+      "text": "Want to help clean up Central Park next weekend? Looking for volunteers to join our group!",
+      "expected": "should_match",
+      "category": "Environment & Parks"
+    },
+    {
+      "id": "post_006",
+      "author": "did:plc:test006",
+      "text": "Does anyone know how to volunteer for medical research studies? Looking for paid opportunities.",
+      "expected": "should_not_match_well",
+      "category": "Health & Medical but paid, not volunteering"
+    },
+    {
+      "id": "post_007",
+      "author": "did:plc:test007",
+      "text": "I want to mentor young girls learning to code. Any programs in NYC?",
+      "expected": "should_match",
+      "category": "Education & Youth"
+    },
+    {
+      "id": "post_008",
+      "author": "did:plc:test008",
+      "text": "The weather is beautiful today! Perfect for a walk in the park.",
+      "expected": "should_not_match",
+      "category": "N/A"
+    },
+    {
+      "id": "post_009",
+      "author": "did:plc:test009",
+      "text": "Homeless shelters really need help serving meals. I volunteer every Tuesday evening.",
+      "expected": "should_match",
+      "category": "Community & Social Services"
+    },
+    {
+      "id": "post_010",
+      "author": "did:plc:test010",
+      "text": "Looking for a job in the nonprofit sector. Anyone hiring?",
+      "expected": "should_not_match",
+      "category": "N/A - job seeking, not volunteering"
+    },
+    {
+      "id": "post_011",
+      "author": "did:plc:test011",
+      "text": "I love dogs so much! Just adopted the cutest puppy 🐶",
+      "expected": "should_not_match",
+      "category": "N/A - about pets but not volunteering"
+    },
+    {
+      "id": "post_012",
+      "author": "did:plc:test012",
+      "text": "Community gardens are the best! Would love to help maintain one in Queens.",
+      "expected": "should_match",
+      "category": "Environment & Parks"
+    },
+    {
+      "id": "post_013",
+      "author": "did:plc:test013",
+      "text": "Need volunteers for beach cleanup in Long Island this Saturday! DM for details.",
+      "expected": "should_not_match_well",
+      "category": "Environment but outside NYC/not in our opportunities"
+    },
+    {
+      "id": "post_014",
+      "author": "did:plc:test014",
+      "text": "I'm interested in helping seniors with technology. Any volunteer programs for that?",
+      "expected": "should_not_match_well",
+      "category": "Education but not in our opportunities (no senior tech programs)"
+    },
+    {
+      "id": "post_015",
+      "author": "did:plc:test015",
+      "text": "Finally got my volunteer hours done for school. So glad that's over!",
+      "expected": "should_not_match",
+      "category": "N/A - mentions volunteering but not seeking opportunities"
+    },
+    {
+      "id": "post_016",
+      "author": "did:plc:test016",
+      "text": "Where can I donate winter coats in NYC? Have a bunch to give away.",
+      "expected": "should_match",
+      "category": "Community & Social Services - Winter Wishes Drive"
+    },
+    {
+      "id": "post_017",
+      "author": "did:plc:test017",
+      "text": "I want to make a difference in my neighborhood. Any ideas on how to start?",
+      "expected": "should_match",
+      "category": "Community & Social Services"
+    },
+    {
+      "id": "post_018",
+      "author": "did:plc:test018",
+      "text": "Does anyone volunteer with their dog? My golden retriever is so friendly!",
+      "expected": "should_not_match_well",
+      "category": "Animals but therapy dogs not in our opportunities"
+    },
+    {
+      "id": "post_019",
+      "author": "did:plc:test019",
+      "text": "Help needed: packing meals for homebound people with serious illnesses. Weekday mornings.",
+      "expected": "should_match",
+      "category": "Health & Medical - God's Love We Deliver"
+    },
+    {
+      "id": "post_020",
+      "author": "did:plc:test020",
+      "text": "Just finished reading a great book about community service. Feeling inspired!",
+      "expected": "should_not_match",
+      "category": "N/A - about volunteering but not seeking"
+    },
+    {
+      "id": "post_021",
+      "author": "did:plc:test021",
+      "text": "Looking to help with tax prep for low-income families. Any volunteer opportunities?",
+      "expected": "should_match",
+      "category": "Community & Social Services - Robin Hood Foundation"
+    },
+    {
+      "id": "post_022",
+      "author": "did:plc:test022",
+      "text": "Who else is going to the concert in Central Park tonight?",
+      "expected": "should_not_match",
+      "category": "N/A"
+    },
+    {
+      "id": "post_023",
+      "author": "did:plc:test023",
+      "text": "I want to be a Big Brother and mentor a kid in the city. How do I sign up?",
+      "expected": "should_match",
+      "category": "Education & Youth - Big Brothers Big Sisters"
+    },
+    {
+      "id": "post_024",
+      "author": "did:plc:test024",
+      "text": "Volunteering abroad next summer! So excited to help build schools in Peru!",
+      "expected": "should_not_match",
+      "category": "N/A - international volunteering"
+    },
+    {
+      "id": "post_025",
+      "author": "did:plc:test025",
+      "text": "Food pantries need help stocking shelves. Can anyone spare a few hours this week?",
+      "expected": "should_match",
+      "category": "Community & Social Services - Food Bank"
+    }
+  ],
+  "summary": {
+    "total_posts": 25,
+    "should_match": 14,
+    "should_not_match": 7,
+    "should_not_match_well": 4
+  }
+}

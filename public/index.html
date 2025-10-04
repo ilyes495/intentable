@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NYC Volunteer Matcher - Live Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="header-content">
+                <h1>🤖 NYC Volunteer Matcher</h1>
+                <p class="subtitle">AI-powered matching of Bluesky posts with NYC volunteering opportunities</p>
+                <div class="status">
+                    <span class="status-indicator" id="connectionStatus">🔴</span>
+                    <span id="statusText">Connecting...</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Stats Dashboard -->
+        <section class="stats-section">
+            <div class="stat-card">
+                <div class="stat-icon">📊</div>
+                <div class="stat-content">
+                    <div class="stat-value" id="totalPosts">0</div>
+                    <div class="stat-label">Posts Processed</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🎯</div>
+                <div class="stat-content">
+                    <div class="stat-value" id="matchCount">0</div>
+                    <div class="stat-label">Matches Found</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📦</div>
+                <div class="stat-content">
+                    <div class="stat-value" id="batchCount">0</div>
+                    <div class="stat-label">Batches Analyzed</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🕐</div>
+                <div class="stat-content">
+                    <div class="stat-value" id="lastUpdate">Never</div>
+                    <div class="stat-label">Last Update</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <button class="tab-button active" onclick="switchTab('recent')">🔥 Recent Matches</button>
+            <button class="tab-button" onclick="switchTab('all')">📋 All Matches</button>
+            <button class="tab-button" onclick="switchTab('opportunities')">💼 Opportunities</button>
+        </div>
+
+        <!-- Recent Matches Tab -->
+        <section id="recentTab" class="tab-content active">
+            <div class="section-header">
+                <h2>Recent Matches</h2>
+                <p>Live updates as matches are found</p>
+            </div>
+            <div id="recentMatches" class="matches-grid">
+                <div class="empty-state">
+                    <div class="empty-icon">🔍</div>
+                    <h3>Waiting for matches...</h3>
+                    <p>Start the matcher to see real-time results</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- All Matches Tab -->
+        <section id="allTab" class="tab-content">
+            <div class="section-header">
+                <h2>All Matches</h2>
+                <p>Complete history of matched posts</p>
+            </div>
+            <div id="allMatches" class="matches-grid">
+                <div class="empty-state">
+                    <div class="empty-icon">📭</div>
+                    <h3>No matches yet</h3>
+                    <p>Matches will appear here once found</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Opportunities Tab -->
+        <section id="opportunitiesTab" class="tab-content">
+            <div class="section-header">
+                <h2>Volunteering Opportunities</h2>
+                <p>15 NYC volunteering opportunities in our database</p>
+            </div>
+            <div id="opportunities" class="opportunities-grid">
+                <div class="loading">Loading opportunities...</div>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
